@@ -1,0 +1,30 @@
+# Simplified requirements for Windows (avoiding long path issues)
+# Install PyTorch CPU separately first with:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+
+# Core packages (install after PyTorch)
+gradio>=4.8.0
+flask>=3.0.0
+flask-cors>=4.0.0
+numpy>=1.26.0
+pillow>=10.0.0
+opencv-python>=4.8.0
+pandas>=2.1.0
+scikit-learn>=1.3.0
+matplotlib>=3.8.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# XAI packages (may take time)
+lime>=0.2.0.1
+shap>=0.44.0
+captum>=0.7.0
+
+# Audio processing
+librosa>=0.10.1
+soundfile>=0.12.1
+
+# Optional: Add these if needed
+# tensorflow>=2.16.1
+# moviepy>=1.0.3
+# av>=11.0.0
